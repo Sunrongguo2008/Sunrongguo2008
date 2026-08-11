@@ -1,5 +1,5 @@
 ## Hi there 👋
-一个苦逼山东高中生
+一个苦逼山东大一新生
 <!--
 **Sunrongguo2008/Sunrongguo2008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
